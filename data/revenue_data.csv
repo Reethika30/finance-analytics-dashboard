@@ -1,0 +1,16 @@
+date,business_unit,product,revenue,customers
+2024-01-01,Retail,Checking,1250000,15000
+2024-01-01,Retail,Savings,890000,12000
+2024-01-01,Retail,Credit Card,2100000,18000
+2024-02-01,Retail,Checking,1280000,15200
+2024-02-01,Retail,Savings,910000,12100
+2024-02-01,Retail,Credit Card,2150000,18300
+2024-03-01,Retail,Checking,1310000,15500
+2024-03-01,Retail,Savings,925000,12300
+2024-03-01,Retail,Credit Card,2200000,18600
+2024-01-01,Commercial,Business Loans,3500000,800
+2024-01-01,Commercial,Treasury,1800000,400
+2024-02-01,Commercial,Business Loans,3600000,820
+2024-02-01,Commercial,Treasury,1850000,410
+2024-03-01,Commercial,Business Loans,3700000,850
+2024-03-01,Commercial,Treasury,1900000,420

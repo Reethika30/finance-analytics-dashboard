@@ -1,0 +1,16 @@
+date,business_unit,category,amount
+2024-01-01,Retail,Marketing,450000
+2024-01-01,Retail,Operations,680000
+2024-01-01,Retail,Technology,320000
+2024-02-01,Retail,Marketing,460000
+2024-02-01,Retail,Operations,690000
+2024-02-01,Retail,Technology,330000
+2024-03-01,Retail,Marketing,470000
+2024-03-01,Retail,Operations,700000
+2024-03-01,Retail,Technology,340000
+2024-01-01,Commercial,Marketing,200000
+2024-01-01,Commercial,Operations,350000
+2024-02-01,Commercial,Marketing,210000
+2024-02-01,Commercial,Operations,360000
+2024-03-01,Commercial,Marketing,220000
+2024-03-01,Commercial,Operations,370000
